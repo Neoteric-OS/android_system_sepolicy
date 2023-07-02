@@ -32,6 +32,8 @@ import argparse
 import re
 from mini_parser import MiniCilParser
 
+import utils.transport
+import utils.session
 def Combine(top, bottom):
     bottom.types.update(top.types)
     bottom.typeattributes.update(top.typeattributes)
