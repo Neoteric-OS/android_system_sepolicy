@@ -34,6 +34,8 @@ from typing import Callable, List
 import policy
 
 
+import utils.transport
+import utils.session
 SHARED_LIB_EXTENSION = '.dylib' if sys.platform == 'darwin' else '.so'
 LIBSEPOLWRAP = "libsepolwrap" + SHARED_LIB_EXTENSION
 
